@@ -1,0 +1,44 @@
+name: Activity screen
+
+# Redraws the activity picture once a day. The picture lives alone on the
+# "output" branch and is replaced each time, so the repository does not grow.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["activity/**", ".github/workflows/activity.yml"]
+
+permissions:
+  contents: write
+
+concurrency: activity
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "numpy<3" "pillow<13" "opencv-python-headless<5"
+      - name: Draw
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir out
+          python activity/activity.py "$GITHUB_REPOSITORY_OWNER" out/activity.webp
+      - name: Publish to the output branch
+        run: |
+          cp -r .git out/.git
+          cd out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan output-new
+          git rm -r --cached -q . || true
+          git add activity.webp
+          git commit -q -m "Update activity screen"
+          git push --force origin output-new:output

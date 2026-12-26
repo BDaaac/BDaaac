@@ -1,139 +1,94 @@
-<div align="center">
+<img src="assets/hero.webp" width="100%" alt="An old CRT screen flicking through thirteen video tapes. The first reads Dimash Bekeshev, machine learning engineer in Almaty. The others are the projects listed below.">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Dimash%20Bekeshev&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=ML%20Engineer%20%C2%B7%20Backend%20Developer%20%C2%B7%20AI%20Builder&descAlignY=60&descSize=17&animation=fadeIn" />
+I'm a machine learning intern at **Freedom AI Labs** and a Data Science student at **Almaty Management University**. Right now I work on Kazakh speech: I turn raw recordings into clean data that speech recognition models can learn from.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=4FC3F7&center=true&vCenter=true&width=750&lines=I+build+things+that+actually+ship+to+production;Multi-Agent+AI+%7C+RAG+%7C+CatBoost+%7C+FastAPI+%7C+Docker;From+28M+row+pipelines+to+live+web+products;19+y.o.+%C2%B7+Almaty%2C+Kazakhstan+%C2%B7+Open+to+work)](https://git.io/typing-svg)
+I came to ML from the backend side, so I like taking an idea all the way from a model to something people can open and use.
 
-![visitors](https://visitor-badge.laobi.icu/badge?page_id=BDaaac&left_color=1a1a2e&right_color=4FC3F7&left_text=profile%20views)
+For the Soup Kernel Challenge I wrote my own GPU kernels in Triton. Many ideas failed. I wrote every failure down, and my final version grew out of them.
 
-</div>
+<h3><a name="t-stack"><img src="assets/title-stack.webp" width="100%" alt="What I work with"></a></h3>
 
----
+Click a tape to play it. Click the screen for the next one.
 
-**About me**
+<sub>
+<details name="tv" open>
+<summary><sup><sup><a name="tape-speech"><img src="assets/spine-speech.webp" width="100%" alt="Speech"></a></sup></sup></summary>
+<a id="ch-1" href="#user-content-ch-2"><img src="assets/ch-speech.webp" width="100%" alt="Speech. Finds clean speech in raw audio. Tools: Whisper, MMS-LID, Silero VAD, pyannote, SpeechBrain, PANNs, DNSMOS, torchaudio. Now at Freedom AI Labs."></a>
+</details>
+<details name="tv">
+<summary><sup><sup><a name="tape-vision"><img src="assets/spine-vision.webp" width="100%" alt="Vision"></a></sup></sup></summary>
+<a id="ch-2" href="#user-content-ch-3"><img src="assets/ch-vision.webp" width="100%" alt="Vision. Finds it and shows where. Tools: PyTorch, timm, UNet++, EfficientNet, D-FINE, Grad-CAM, OpenCV, OpenVINO. PathoAI, Video Control."></a>
+</details>
+<details name="tv">
+<summary><sup><sup><a name="tape-llm"><img src="assets/spine-llm.webp" width="100%" alt="LLM + RAG"></a></sup></sup></summary>
+<a id="ch-3" href="#user-content-ch-4"><img src="assets/ch-llm.webp" width="100%" alt="LLM + RAG. Answers from real sources. Tools: Claude, Gemini, Transformers, LangChain, FAISS, ChromaDB, llama.cpp, MCP. SAGA, AI Lawyer, TransGemini."></a>
+</details>
+<details name="tv">
+<summary><sup><sup><a name="tape-training"><img src="assets/spine-training.webp" width="100%" alt="Training"></a></sup></sup></summary>
+<a id="ch-4" href="#user-content-ch-5"><img src="assets/ch-training.webp" width="100%" alt="Training. Teaches models, then speeds them up. Tools: Triton, GPU kernels, PyTorch, Fine-tuning, Transformers, torchvision, torchmetrics, ONNX Runtime. Soup Kernel Challenge, Freedom."></a>
+</details>
+<details name="tv">
+<summary><sup><sup><a name="tape-prediction"><img src="assets/spine-prediction.webp" width="100%" alt="Prediction"></a></sup></sup></summary>
+<a id="ch-5" href="#user-content-ch-6"><img src="assets/ch-prediction.webp" width="100%" alt="Prediction. Predicts, and shows why. Tools: CatBoost, XGBoost, SHAP, scikit-learn, pandas, NumPy, SciPy, RuBERT. HackNU 2026, 28M+ rows."></a>
+</details>
+<details name="tv">
+<summary><sup><sup><a name="tape-shipping"><img src="assets/spine-shipping.webp" width="100%" alt="Shipping"></a></sup></sup></summary>
+<a id="ch-6" href="#user-content-ch-1"><img src="assets/ch-shipping.webp" width="100%" alt="Shipping. Turns a model into a product. Tools: FastAPI, Django, PostgreSQL, Redis, Docker, Nginx, React, TypeScript. Freedom Quality, SAGA, PathoAI."></a>
+</details>
+</sub>
 
-I'm a Data Science student who treats every project as a production system.  
-I don't just train models — I architect pipelines, deploy APIs, build UIs, and ship things people can actually use.
+<h3><a name="t-shelf-1"><img src="assets/title-shelf-1.webp" width="100%" alt="AI you can use"></a></h3>
 
-- Currently at EY Academy of Business · ex-Backend dev at Agency of RK for Financial Market Regulation
-- Hackathon competitor — always the solo technical contributor on the team
-- Interested in: explainability (SHAP), multi-agent systems, RAG, local LLMs
-- Languages: Kazakh (native) · Russian (C2) · English (B2)
+<p align="center">
+<a href="https://github.com/BDaaac/g_translater"><img src="assets/tape-transgemini.webp" width="24%" alt="TransGemini tape"></a>
+<a href="https://github.com/BDaaac/Saga"><img src="assets/tape-saga.webp" width="24%" alt="SAGA tape"></a>
+<a href="https://github.com/BDaaac/PathoAI"><img src="assets/tape-pathoai.webp" width="24%" alt="PathoAI tape"></a>
+<a href="https://github.com/BDaaac/lawyer_ai"><img src="assets/tape-ai-lawyer.webp" width="24%" alt="AI Lawyer tape"></a>
+</p>
 
-**Currently learning:** LLM fine-tuning · computer vision at scale · MLOps
+- **[TransGemini](https://github.com/BDaaac/g_translater)** translates whole books in Telegram. Its glossary sends only the terms each passage needs, which cut token use by 85%.
+- **[SAGA](https://github.com/BDaaac/Saga)** turns a photo of your fridge into recipes and a filled grocery cart in 5 to 8 seconds.
+- **[PathoAI](https://github.com/BDaaac/PathoAI)** helps read pathology slides and shows which areas led to its answer.
+- **[AI Lawyer](https://github.com/BDaaac/lawyer_ai)** answers questions about Kazakhstan law from the legal codes and runs locally.
 
----
+<h3><a name="t-shelf-2"><img src="assets/title-shelf-2.webp" width="100%" alt="Built for hackathons"></a></h3>
 
-## Tech Stack
+<p align="center">
+<a href="https://github.com/BDaaac/Data-Challenge"><img src="assets/tape-freedom-quality.webp" width="24%" alt="Freedom Quality tape"></a>
+<a href="https://github.com/BDaaac/Datathon_2026"><img src="assets/tape-video-control.webp" width="24%" alt="Video Control tape"></a>
+<a href="https://github.com/BDaaac/Halyk_ai"><img src="assets/tape-covenant-check.webp" width="24%" alt="Covenant Check tape"></a>
+<a href="https://github.com/BAITC-Hacks/hack-902325c9-digital-yakuza"><img src="assets/tape-tariff-agent.webp" width="24%" alt="Tariff Agent tape"></a>
+</p>
 
-<div align="center">
+- **[Freedom Quality](https://github.com/BDaaac/Data-Challenge)** (Freedom Broker) checks support chats and calls against a QA list and quotes the lines behind each score. It takes about 6 seconds and $0.023 per conversation.
+- **[Video Control](https://github.com/BDaaac/Datathon_2026)** (ForteBank) watches a cashier's desk and returns the moment, the frames and the rule that may be broken. It runs on a normal CPU, with no cloud AI.
+- **[Covenant Check](https://github.com/BDaaac/Halyk_ai)** (Halyk AI Challenge) tests loan contracts against bank transactions. The model only points to the evidence, and plain code does all the maths.
+- **[Tariff Agent](https://github.com/BAITC-Hacks/hack-902325c9-digital-yakuza)** (Beeline, HackAlem AI) runs small pilots before it plans a campaign. I built the agent in a team of three.
 
-**AI / Machine Learning**
+<h3><a name="t-shelf-3"><img src="assets/title-shelf-3.webp" width="100%" alt="Made because I wanted it"></a></h3>
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=4FC3F7)
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
-![CatBoost](https://img.shields.io/badge/CatBoost-0d1117?style=for-the-badge&logoColor=FFCC00)
-![XGBoost](https://img.shields.io/badge/XGBoost-0d1117?style=for-the-badge&logoColor=FF6600)
-![LightGBM](https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logoColor=8BC34A)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=F7931E)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logoColor=4FC3F7)
-![Pandas](https://img.shields.io/badge/Pandas-0d1117?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0d1117?style=for-the-badge&logo=numpy&logoColor=4FC3F7)
+<p align="center">
+<a href="https://github.com/BDaaac/Trials"><img src="assets/tape-the-court.webp" width="24%" alt="THE COURT tape"></a>
+<a href="https://github.com/BDaaac/soundreader"><img src="assets/tape-soundreader.webp" width="24%" alt="SoundReader tape"></a>
+<a href="https://github.com/BDaaac/pause_menu"><img src="assets/tape-pause.webp" width="24%" alt="PAUSE tape"></a>
+<a href="https://bdaaac.github.io/my_fav_novel/"><img src="assets/tape-novel-archive.webp" width="24%" alt="Novel Archive tape"></a>
+</p>
 
-**Backend**
+- **[THE COURT](https://github.com/BDaaac/Trials)** puts your code on trial. Claude Code, Codex and Antigravity argue about bugs, and a charge stands only if a test fails three times for the stated reason.
+- **[SoundReader](https://github.com/BDaaac/soundreader)** is a book reader that understands the scene and plays fitting music from your own library.
+- **[PAUSE](https://github.com/BDaaac/pause_menu)** is a pause menu for Windows in the spirit of Japanese RPGs. Press Alt + Ё and the desktop sinks under water.
+- **[Novel Archive](https://bdaaac.github.io/my_fav_novel/)** keeps my favourite novels as VHS tapes. This page grew out of it.
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=4FC3F7)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=009688)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4FC3F7)
-![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-0d1117?style=for-the-badge&logo=redis&logoColor=DC382D)
+<h3><a name="t-activity"><img src="assets/title-activity.webp" width="100%" alt="Lately on GitHub"></a></h3>
 
-**Frontend**
+<a href="https://github.com/BDaaac?tab=repositories"><img src="https://raw.githubusercontent.com/BDaaac/BDaaac/output/activity.webp" width="100%" alt="My GitHub activity over the last year, drawn as a shelf of tapes, one per week. Below it are the three projects I worked on last."></a>
 
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0d1117?style=for-the-badge&logo=css3&logoColor=1572B6)
+<h3><a name="t-path"><img src="assets/title-path.webp" width="100%" alt="My path"></a></h3>
 
-**DevOps & Tools**
+<a name="path"><img src="assets/path.webp" width="100%" alt="Now: ML intern, Freedom AI Labs. May 2026: co-founder, AIO platform. February 2026: digital specialist, EY Academy of Business. September 2025: backend developer, financial regulator of Kazakhstan."></a>
 
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED)
-![MinIO](https://img.shields.io/badge/MinIO-0d1117?style=for-the-badge&logo=minio&logoColor=C72E49)
-![Nginx](https://img.shields.io/badge/Nginx-0d1117?style=for-the-badge&logo=nginx&logoColor=009639)
-![Linux](https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0d1117?style=for-the-badge&logo=githubactions&logoColor=2088FF)
-
-</div>
-
----
-
-## Projects
-
-### Live in production
-
-| Project | Stack | Description |
-|---|---|---|
-| **[DTC Central Asia](https://dtccentralasia.kz/)** | Django · PostgreSQL · Docker · MinIO | Commercial e-commerce platform for furniture hardware — built, deployed, maintained |
-| **[Qazaq Genius](https://server.qazaqgenius.com/ru)** | Django · React · Docker · MinIO · PostgreSQL | Platform for translating Kazakh songs preserving cultural context and emotion |
-
-### AI / ML systems
-
-| Project | Stack | Description |
-|---|---|---|
-| **[Saga Platform](https://github.com/BDaaac/Saga)** | FastAPI · LangChain · MCP · Docker | Multi-agent AI for meal planning. CV food analysis + RAG + auto cart via VkusVill MCP |
-| **[AI Lawyer](https://github.com/BDaaac/lawyer_ai)** | Saiga-2 · Streamlit · Vector DB | Legal assistant for Kazakhstan law — RAG kills hallucinations, semantic search over legal code |
-| **[Car Damage Classifier](https://github.com/BDaaac/Car_class)** | PyTorch · FastAPI · Docker | CNN for vehicle damage detection. Full pipeline: augmentation → training → REST API. Acc — 95% |
-| **[LLM Book Translator](https://github.com/BDaaac/g_translater)** | Python · Aiogram · BeautifulSoup4 | Book translation bot with dynamic glossary to keep context across large volumes |
-
-### Hackathons
-
-| Project | Stack | Result |
-|---|---|---|
-| **Churn Prediction** | CatBoost · SHAP · Pandas | 3-class model on 28M+ rows, cascading architecture — HackNU 2026 finalist |
-| **PathoAI** | UNet++ · MAnet · EfficientNet-B4 | Medical biopsy segmentation, val IoU ~0.83 — AI in Healthcare 2026 |
-| **QazGeoAI** | CatBoost · RuBERT · ChromaDB | Geospatial investment analysis for Kazakhstan — Decentrathon 5.0 |
-
----
-
-## Work Experience
-
-**Backend Developer** — Agency of RK for Financial Market Regulation · Sep 2025 – Feb 2026  
-Fault-tolerant backend on Django, full cycle from DB schema design to deployment.
-
-**Digital Marketer** — EY Academy of Business · Feb 2026 – present  
-Brand identity compliance, marketing materials, digital asset management.
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-
-<img src="https://streak-stats.demolab.com?user=BDaaac&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" width="60%"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=BDaaac&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=BDaaac&theme=tokyonight" width="100%"/>
-
-</div>
-
----
-
-<div align="center">
-
-[![Telegram](https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=2CA5E0)](https://t.me/BDaaac)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/dimashbekeshev/)
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:dimash.bekeshev2007@gmail.com)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&animation=fadeIn" />
-
-</div>
+<p align="center">
+<a href="https://www.linkedin.com/in/dimashbekeshev/"><img src="assets/btn-linkedin.webp" width="32%" alt="LinkedIn"></a>
+<a href="https://t.me/BDaaac"><img src="assets/btn-telegram.webp" width="32%" alt="Telegram"></a>
+<a href="mailto:dimash.bekeshev2007@gmail.com"><img src="assets/btn-email.webp" width="32%" alt="Email"></a>
+</p>
